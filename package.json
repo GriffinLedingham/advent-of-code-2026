@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "dev": "bun src/runner.ts",
+    "time": "bun src/runner.ts time"
+  }
+}
