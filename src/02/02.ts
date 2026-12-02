@@ -36,7 +36,7 @@ export function getWaypointDistance(
   return wrappedDist;
 }
 
-class Script_sample implements DayScript {
+class Script_02 implements DayScript {
   run(input: string): void {
     let distanceSum = 0;
     for (let i = 0; i < input.length; i++) {
@@ -56,4 +56,4 @@ class Script_sample implements DayScript {
   }
 }
 
-export default Script_sample;
+export default Script_02;
